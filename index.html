@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Happy Birthday! 🎂</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+  <canvas id="matrixCanvas"></canvas>
+  <div id="countdownWrap"><div id="countdownNum" class="cd-num">3</div></div>
+  <div id="welcomeMsg" class="hidden">
+    <div class="hb-text">HAPPY BIRTHDAY</div>
+    <div class="name-text">✨ SARAL ✨</div>
+    <div class="sub-text">May your day be as magical as you are 💖</div>
+    <button class="btn-glow" id="enterBtn">Enter the Celebration →</button>
+  </div>
+  <div id="cfBox"></div>
+</div>
+
+<!-- PAGE 2: BOOK -->
+<div id="page2" class="page">
+  <nav class="nav-bar">
+    <span class="nav-logo">🎂 Birthday</span>
+    <div class="nav-links">
+      <button class="nav-btn active" data-page="page2">📖 Album</button>
+      <button class="nav-btn" data-page="page3">💌 Message</button>
+      <button class="nav-btn" data-page="page4">💖 Heart</button>
+    </div>
+  </nav>
+  <div class="page-content">
+    <h1 class="page-title">📖 Memory Book</h1>
+    <div class="book-scene">
+      <div class="book-wrap">
+        <!-- LEFT PAGE -->
+        <div class="b-half b-left" id="bLeft"></div>
+        <!-- SPINE -->
+        <div class="b-spine"></div>
+        <!-- RIGHT AREA -->
+        <div class="b-half b-right-area">
+          <div class="b-under" id="bUnder"></div>
+          <div class="b-flip-card" id="bFlipCard">
+            <div class="b-face b-front" id="bFront"></div>
+            <div class="b-face b-back"  id="bBack"></div>
+          </div>
+        </div>
+      </div>
+      <div class="book-nav">
+        <button class="book-btn" id="prevPage">‹ Back</button>
+        <span class="book-pnum" id="pageNum">1 / 7</span>
+        <button class="book-btn" id="nextPage">Next ›</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 3: WISHES -->
+<div id="page3" class="page">
+  <nav class="nav-bar">
+    <span class="nav-logo">🎂 Birthday</span>
+    <div class="nav-links">
+      <button class="nav-btn" data-page="page2">📖 Album</button>
+      <button class="nav-btn active" data-page="page3">💌 Message</button>
+      <button class="nav-btn" data-page="page4">💖 Heart</button>
+    </div>
+  </nav>
+  <div class="page-content">
+    <div class="special-msg-wrapper">
+      <h1 class="special-msg-title">A Special Message</h1>
+      <div class="special-msg-box">
+        Happy Birthday to my forever person ❤️
+
+We first met in 4th standard, and from that day itself our friendship slowly started growing. In 5th standard, when both of us were shifted to another class together, our bond became even stronger. From then on, we continued together with so many beautiful memories — lots of punishments, sharing food, laughing for no reason, and enjoying every small moment.
+
+There was a small break in our friendship during 7th standard because of our possessiveness, but deep down we both understood each other very well. Then in 8th standard, we started talking again, and honestly our friendship became stronger than before. I trusted you so much that I shared all my family matters and personal things only with you.
+
+10th standard gave us some of the best memories of our school life. Sitting together, laughing endlessly, making new friends, and enjoying every single day — those moments will always stay special to me.
+
+Then came 11th, 12th, and now college life… Even after all these years, there has never been a heartbreak in our friendship. No matter what happens, I truly want us to stay together till the end of our lives.
+
+Thank you for being my safe place, my best friend, and one of the most important people in my life. Once again, Happy Birthday ❤️
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 4: HEART -->
+<div id="page4" class="page">
+  <canvas id="starCanvas"></canvas>
+  <nav class="nav-bar">
+    <span class="nav-logo">🎂 Birthday</span>
+    <div class="nav-links">
+      <button class="nav-btn" data-page="page2">📖 Album</button>
+      <button class="nav-btn" data-page="page3">💌 Message</button>
+      <button class="nav-btn active" data-page="page4">💖 Heart</button>
+    </div>
+  </nav>
+  <div class="page-content heart-content">
+    <h1 class="page-title">💖 Heart of Memories</h1>
+    <div class="heart-wrap" id="heartWrap"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
